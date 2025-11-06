@@ -1,0 +1,29 @@
+body{
+   
+    color:#82a5ca; 
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    margin: 0px;
+}
+#Hero{
+     background-image: url("images/galaxy.webp");
+      background-size: cover;
+      padding: 2px 0 12px 0;
+
+}
+#id{
+    text-shadow: 0 0 10px black;
+}
+button{
+    background-color: white;
+    padding: 6px 12px;
+    border: none;
+    font-family: "Orbitron", sans-serif;
+    
+}
+.underline{
+    border-bottom: 4px solid white;
+}
+#SpaceX-Logo{
+    width: 100px;
+}
